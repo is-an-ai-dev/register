@@ -1,0 +1,17 @@
+{
+  "user": {
+    "username": "maniakkk"
+  },
+  "description": {
+    "purpose": "Zhaodetang, a herbal skincare brand by AI video creator maniackkk, currently hosted at zhaodetang.pages.dev"
+  },
+  "subdomain": "zhaodetang",
+  "records": [
+    {
+      "type": "CNAME",
+      "name": "zhaodetang",
+      "value": "zhaodetang.pages.dev",
+      "proxied": false
+    }
+  ]
+}
