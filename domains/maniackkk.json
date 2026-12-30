@@ -1,0 +1,17 @@
+{
+  "user": {
+    "username": "maniakkk"
+  },
+  "description": {
+    "purpose": "Personal AI project page introducing AI video work and the Zhaodetang brand, currently hosted at maniackkk.pages.dev"
+  },
+  "subdomain": "maniackkk",
+  "records": [
+    {
+      "type": "CNAME",
+      "name": "maniackkk",
+      "value": "maniackkk.pages.dev",
+      "proxied": false
+    }
+  ]
+}
